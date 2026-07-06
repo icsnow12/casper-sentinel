@@ -1,0 +1,20 @@
+version: 2
+
+updates:
+  # Node.js / Next.js
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+
+  # Rust workspace
+  - package-ecosystem: "cargo"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+
+  # Governance contract
+  - package-ecosystem: "cargo"
+    directory: "/contracts/casper-sentinel-governance"
+    schedule:
+      interval: "weekly"
